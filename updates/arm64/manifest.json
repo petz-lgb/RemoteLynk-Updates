@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "0.8.24",
-  "build": 108,
+  "version": "0.8.25",
+  "build": 109,
   "arch": "arm64",
-  "file": "RemoteLynk_0.8.24_108.rlupd",
-  "sha256": "6808114fc7ed3f32a3976270a8112824556d2b8b5fac2b2cd24316e8d5f7074e",
-  "bytes": 2015740
+  "file": "RemoteLynk_0.8.25_109.rlupd",
+  "sha256": "87fc9de948d27ce2bbfcde703f7d100efe86e9b417aa37161fe76549f9b06351",
+  "bytes": 2039916
 }
