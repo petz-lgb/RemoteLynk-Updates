@@ -1,9 +1,8 @@
 # RemoteLynk – Updates
 
-Öffentliches Repository für künftig freigegebene RemoteLynk-Desktop-Releases.
+Aktuell veröffentlicht: **1.0.08 (Build 119)**.
 
-**Derzeit sind noch keine Installations- oder Updatepakete freigegeben.** Der bestehende Updatekanal über `https://remotelynk.eu/rlupdates/` bleibt vorerst maßgeblich.
+- [Apple Silicon – Manifest](updates/arm64/manifest.json)
+- [Intel – Manifest](updates/x86_64/manifest.json)
 
-Dieser öffentliche Bereich darf **keine Quellen mit geheimen Schlüsseln, Zertifikate, Update-Signaturschlüssel oder Zugangsdaten** enthalten. Release-Artefakte werden erst nach erfolgreichen Build-, Codesign- und Update-Tests veröffentlicht.
-
-Entwicklungsquellcode liegt in einem separaten privaten Repository.
+Dieses Repository enthält die verschlüsselten Online-Updates und Manifeste. RemoteLynk prüft Paketintegrität und App-Signatur vor der Installation. Private Quellen, lokale Installationsarchive und Schlüssel gehören nicht hierher.
