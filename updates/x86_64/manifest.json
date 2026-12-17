@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "1.0.12",
-  "build": 123,
+  "version": "1.0.13",
+  "build": 124,
   "arch": "x86_64",
-  "file": "RemoteLynk_1.0.12_123.rlupd",
-  "sha256": "2f0d5b3649257b3bfa276834e2c7b0749fcb311a24817231bcd3bc70bbd46ade",
-  "bytes": 2508832
+  "file": "RemoteLynk_1.0.13_124.rlupd",
+  "sha256": "cd70cd734c5d3bb8aba9991e7416f8cc771be34021e7f19b4259286daa8a5065",
+  "bytes": 2508799
 }
