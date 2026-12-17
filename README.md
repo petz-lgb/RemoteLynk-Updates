@@ -1,6 +1,6 @@
 # RemoteLynk – Updates
 
-Aktuell veröffentlicht: **1.0.14 (Build 125)**.
+Aktuell veröffentlicht: **1.0.15 (Build 126)**.
 
 - [Apple Silicon – Manifest](updates/arm64/manifest.json)
 - [Intel – Manifest](updates/x86_64/manifest.json)
