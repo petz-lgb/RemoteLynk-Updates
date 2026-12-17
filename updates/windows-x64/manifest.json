@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "version": "0.2.0-preview.3",
+  "build": 9,
+  "arch": "win-x64",
+  "tag": "windows-preview-9-50029658706-1",
+  "file": "RemoteLynk-Windows-Build-9.rlwinupd",
+  "bytes": 123800805,
+  "sha256": "6fecfbf2f393503e523ea211798ce101f8f78c75dc9431ae4b851be19ae785d7",
+  "exe_sha256": "f46429cd5abd7402687126971cd5689601f0644f573b6064b7cc9189b11f1669",
+  "key": "LGHxkH1IIP1htbM5UbfmZLUiPqcdMjIQW-vdLNpXn_A",
+  "key_signature": "WVaGeL2HlWJStZoV7LAIF5Lw0aBrJfoQNP0jlxkd9-YV-T76gLqOU23ZMHgKd96XVqM3UxzgciqXYxBMgynQ0R8VJnuJbLyEkuU34g0bIZ-LFaLmNCBHqY5nBc-73ttGaw_ZoLZ6nbjmrpaoQF46Xbo3_B6xziWv3o82vi5fK_a8SvoRZscnFD3z8JhVkzOLPEOXyvSzgniB_ourA7SrNo7b1djjyRHZvNVKCTVgFGPdWxYN--isZvo-elpc-d9__CI81MM7H7WoiWiq6q15ghY3O13I7acw_D3QylEl_YXn7x05LV5HrlPQRf9eh8oxZ7wH5epe9sEARQCbx4laHA",
+  "signature": "krQ9trcM5WXr7yLb7vmKlrsetjDVRFlhsod3UoZXbJlp5RyO1pFssXOsD-6AnibQwuNN1Pctthi0LhUobNnEBg"
+}
