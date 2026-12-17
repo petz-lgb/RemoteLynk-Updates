@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "version": "0.3.1-preview.0",
-  "build": 11,
+  "version": "0.3.2-preview.0",
+  "build": 12,
   "arch": "win-x64",
-  "tag": "windows-preview-11-50064938343-1",
-  "file": "RemoteLynk-Windows-Build-11.rlwinupd",
-  "bytes": 134790786,
-  "sha256": "b067c39468b7bbbd0339cad2af6c77a1cd3fd12e1d02e81bf476c5d0ab3d7b80",
-  "exe_sha256": "3e465db3a3a611cb1d79dd2e346c9b4e9bd407f08bee5cba2b27c07ad40f7c44",
-  "key": "4yY5BIUUEllO8oCu74mOplnhrNUO2NejJvtkzxSPzgU",
-  "key_signature": "cgm5t2gIA7I7dVGzceR5fPuauxI6LgVw2MF4qr5mBBKPsp9OAsTG6QGUcPQh6L9UPNe7NTeUiqbFrYr-3ls_eF7r2fFOvw8oaCxqHMgAO3mPazcstJSOvrGbGSTPzCyU0nVio5jNNpBBsJxEOZW8B4CpFTZXAKcY0PvyYpxcHt0FtB3TKtUOOLaYbC4o0hGIuHcHU4WT9WYmE4ZEihMpRx1M8xvvj1OFrnVqPo6Gt7X_x5jFy0HOSNhJrOehSb0E1O1kQ2UK3OxjL8VCncUmr4x_nAloUsAEwwpO9kecaYR9b2J3RnUhy-s2t7j64rDzVCZ-Lwlu7GmRWBzo_5Nhjw",
-  "signature": "FUFZx8LY_nRLjuiDkivEi0HQLXVADYfBGrQfjArgz11f8kRNvM-15AL2XRD0nP09QFaA_rihAlSVlRVTfBYzCg"
+  "tag": "windows-preview-12-50072694544-1",
+  "file": "RemoteLynk-Windows-Build-12.rlwinupd",
+  "bytes": 167226432,
+  "sha256": "b8f7f42c4826123916f4a60b70214c67e46723d0e9ab18a99a756da9abfcc014",
+  "exe_sha256": "2bfee277903b6be3ee8cd28808e07e21e2f919d74cb0816cce766e044f736dd9",
+  "key": "iQ0JphSPblIX6pYZXM25r-ZCD0gNSdZK6fLMgcHuyJ4",
+  "key_signature": "eDhd_p-JM3127nWRAoPrAd07qguboFAFEgJmiVD7tw4Nl0Zx5mjQNqp_U4RvQamZMyxzHpsnSzlMPiV0K6-YKWdHKdL2J1R0lyZw9KRoTlYoMDZx9kKc5dGXQKTEavLyrBAz9PefY76336Eq69UQHOtfSpNOzqsVIWrvGtZFcMM88-xeWBmetQkwSAf1n9sF9_VO3thHd2nGZDszVbX3xagHONykd85aGKKz5p11G7yWd_BpKKx3vlJ4ZtCZrfYxmE_jBpYqMeuSbftWGjMkpEdEagNF-ZziYA9IhWWOy3HlUd6bBKPJErba7zf3i3SojI6W1prANykbfvSFNnHA_Q",
+  "signature": "7CQBRXlCaA362SYM4kTiLRE3vqvhP1cH1xt3A34X1Yo_4t4wTl7rr_OcOCPZKa1se7Sj1p2Clgdo4Y7zPLeeAQ"
 }
